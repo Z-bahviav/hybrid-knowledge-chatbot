@@ -1,0 +1,12 @@
+streamlit
+pandas
+tabulate
+openpyxl
+xlrd
+requests
+beautifulsoup4
+pypdf
+python-docx
+google-genai
+twilio
+pytest
